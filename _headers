@@ -1,0 +1,6 @@
+/assets/css/*
+  Content-Type: text/css; charset=utf-8
+/assets/js/*
+  Content-Type: text/javascript; charset=utf-8
+/assets/data/*
+  Content-Type: application/json; charset=utf-8
