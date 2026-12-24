@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="MACABRONI">
+  <rect width="120" height="120" fill="#F7F4EF"/>
+  <circle cx="60" cy="60" r="50" fill="none" stroke="#C6A972" stroke-width="1.5"/>
+  <text x="60" y="80" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#1F1F1F">M</text>
+</svg>
